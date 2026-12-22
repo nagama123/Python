@@ -14,3 +14,12 @@ for num in s2:
     if num not in s1:
         result.add(num)
 print(result)
+
+# find unique vowles in string 
+str = "Python is programming language"
+vowles = ['a', 'e', 'i', 'o', 'u']
+result1 = set()
+for letter in str:
+    if letter in vowles:
+        result1.add(letter)
+print(result1)
