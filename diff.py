@@ -6,3 +6,11 @@ for num in s1:
     if num not in s2:
         result.add(num)
 print(result)
+
+for num in s1:
+    if num not in s2:
+        result.add(num)
+for num in s2:
+    if num not in s1:
+        result.add(num)
+print(result)
