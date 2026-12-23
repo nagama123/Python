@@ -83,6 +83,13 @@ for key,value in marks.items():
 print("Subject name:",subject)
 print("Highest Marks:", max)
     
+#11. Sum Dictionary Values 
+#Task: Calculate total sales without using sum(). 
+sales = {"Monday": 1000, "Tuesday": 1500, "Wednesday": 2000} 
+sum = 0
+for s in sales.values():
+    sum = sum + s
+print(sum)
 
 
 
