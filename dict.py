@@ -171,6 +171,18 @@ for key,value in data.items():
         output[key] = value
 print(output) 
 
+# Create a Dictionary from Two Lists 
+# Task: Combine both lists into a dictionary. 
+# Expected output: {'id': 101, 'name': 'Amit', 'salary': 50000} 
+
+columns = ["id", "name", "salary"] 
+values = [101, "Amit", 50000]
+result = {}
+for i in range(len(columns)):
+    result[columns[i]] = values[i]
+print(result)
+    
+
 
 
 
