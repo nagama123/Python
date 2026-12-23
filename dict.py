@@ -6,13 +6,25 @@ print(student)
 #Task: Print only the student name and course. 
 student = {
     "Name": "Rahul", "Age": 25, "Course": "CSE"}
-print(student.keys())
+#print(student)
 #print(student["Course"])
 
 for key in student.keys():
     print(key)
 for value in student.values():
     print(value)
+
+#print(student.items())
+for key,value in student.items():
+    print(key,value)
+
+print(student)
+
+#Task: Add "department": "IT". 
+employee = {"name": "John", "salary": 50000} 
+employee["Department"] = "IT"
+print(employee)
+
 
 
 
