@@ -38,6 +38,22 @@ print(employee)
 if "salary" in employee.keys():
     print("salary key exists") 
 
+#7. Print All Keys and Values 
+#Task: Use a for loop to print every key and value. 
+for key,value in employee.items():
+    print(key,value)
+
+#8. Count Character Frequency 
+#Task: Count occurrences of each character
+
+text = "programming" #
+count_char = {}
+for s in text:
+    if s not in count_char:
+        count_char[s] = 1
+    elif s in count_char:
+        count_char[s] += 1 #count_char[s]+1
+print(count_char)
 
 
 
