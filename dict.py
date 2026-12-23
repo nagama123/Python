@@ -133,8 +133,19 @@ for key,value in data.items():
     reverse[value] = key
 print(reverse)
 
+# 16. Group Numbers into Even and Odd 
+# Task: Create a dictionary containing separate even and odd lists. 
 
-
+numbers = [1, 2, 3, 4, 5, 6, 7, 8] 
+group = {'even':[],
+         'odd':[]
+        }
+for num in numbers:
+    if num % 2 == 0:
+        group["even"].append(num)
+    else:
+        group["odd"].append(num)
+print(group)
 
 
 
