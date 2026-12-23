@@ -159,7 +159,17 @@ for key,value in students.items():
         if value["marks"] > 80 and value["name"] not in score:
             score.append(value["name"])
 print(score)
-    
+
+# 18. Remove Duplicate Values 
+# Task: Remove entries with duplicate values, keeping first occurrence. 
+#Expected output: {'a': 10, 'b': 20, 'd': 30} 
+
+data = {"a": 10, "b": 20, "c": 10, "d": 30, "e": 20}   
+output = {}
+for key,value in data.items():
+    if value not in output.values():
+        output[key] = value
+print(output) 
 
 
 
