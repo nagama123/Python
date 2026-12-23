@@ -27,6 +27,12 @@ print(employee)
 
 employee.update({"exp":"4", "city":"Banglore"})
 print(employee)
+employee.pop("exp")
+print(employee)
+employee["salary"] = 60000
+print(employee)
+
+
 
 
 
