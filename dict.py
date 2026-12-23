@@ -147,6 +147,21 @@ for num in numbers:
         group["odd"].append(num)
 print(group)
 
+# 17. Nested Dictionary 
+# Task: Print names of students scoring above 80. 
+
+students = {101: {"name": "Amit", "marks": 85}, 
+            102: {"name": "Raj", "marks": 92}, 
+            103: {"name": "Priya", "marks": 78}} 
+score = []
+for key,value in students.items():
+    for student in value:
+        if value["marks"] > 80 and value["name"] not in score:
+            score.append(value["name"])
+print(score)
+    
+
+
 
 
 
