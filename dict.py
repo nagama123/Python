@@ -110,6 +110,22 @@ for key in dict1.keys():
         common.add(key)
 print(common)
 
+#14. Filter Dictionary Values 
+#Task: Create a new dictionary with salaries above 50000. 
+
+employees = {"Amit": 45000, "Raj": 60000, "Priya": 75000, "Sam": 40000} 
+high_salary = {}
+low_salary = {}
+for key,value in employees.items():
+    if value > 50000 and key not in high_salary:
+        high_salary[key] = value
+    elif value < 50000 and key not in low_salary:
+        low_salary[key] = value
+print(high_salary)
+print(low_salary)
+
+
+
 
 
 
