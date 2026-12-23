@@ -27,10 +27,18 @@ print(employee)
 
 employee.update({"exp":"4", "city":"Banglore"})
 print(employee)
+#4. Remove a Key 
 employee.pop("exp")
 print(employee)
+#5. Update a Dictionary 
 employee["salary"] = 60000
 print(employee)
+
+#6. Task: Check whether "salary" exists. 
+if "salary" in employee.keys():
+    print("salary key exists") 
+
+
 
 
 
