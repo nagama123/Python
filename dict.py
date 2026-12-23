@@ -124,6 +124,15 @@ for key,value in employees.items():
 print(high_salary)
 print(low_salary)
 
+#15. Reverse Keys and Values 
+#Task: Swap keys and values. 
+
+data = {"a": 1, "b": 2, "c": 3} 
+reverse = {}
+for key,value in data.items():
+    reverse[value] = key
+print(reverse)
+
 
 
 
