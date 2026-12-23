@@ -25,6 +25,11 @@ employee = {"name": "John", "salary": 50000}
 employee["Department"] = "IT"
 print(employee)
 
+employee.update({"exp":"4", "city":"Banglore"})
+print(employee)
+
+
+
 
 
 
