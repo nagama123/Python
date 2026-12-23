@@ -99,6 +99,21 @@ dict2 = {"c": 30, "d": 40}
 dict1.update(dict2)
 print(dict1)
 
+#13. Find Common Keys 
+#Task: Find keys present in both dictionaries. 
+
+dict1 = {"a": 10, "b": 20, "c": 30} 
+dict2 = {"b": 40, "c": 50, "d": 60} 
+common = set()
+for key in dict1.keys():
+    if key in dict2.keys():
+        common.add(key)
+print(common)
+
+
+
+
+
 
 
 
