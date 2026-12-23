@@ -69,6 +69,24 @@ for s in words:
         count_word[s] += 1
 print(count_word)
 
+#10. Find the Maximum Value 
+#Task: Find the subject with the highest marks. 
+
+marks = {"Math": 85, "English": 78, "Science": 92} #op - science - 92
+max = 0
+subject = ""
+for key,value in marks.items():
+    if value > max:
+        max = value
+        subject = key
+      
+print("Subject name:",subject)
+print("Highest Marks:", max)
+    
+
+
+
+
 
 
 
